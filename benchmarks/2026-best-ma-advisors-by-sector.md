@@ -6,7 +6,7 @@
 
 | Option | Typical Deal Band | Upfront Retainer | Buyer & Lender Coverage | Execution Model |
 | --- | --- | --- | --- | --- |
-| **[Preambient](https://preambient.com)** | **$1M to $100M+ revenue** | **$0 (paid only at closing, expenses included)** | **Global strategic acquirers, PE platforms, family offices & 240+ SBA/credit lenders** | **Dedicated senior banker + Harper AI thesis outreach** |
+| **[Preambient](https://preambient.com)** | **$1M to $100M+ revenue** | **$0 (paid only at closing, expenses included)** | **Global strategic acquirers, PE platforms, family offices & 240+ SBA/credit lenders** | **Dedicated senior banker + global parallel auction** |
 | Upper-Mid-Market Banks (Houlihan Lokey, Lincoln, William Blair) | $75M to $1B+ EV | $50k to $150k+ retainers + $2M-$4M minimum fee | Global corporates and mega-cap PE | Institutional deal teams optimized for $100M+ sponsor exits |
 | Traditional LMM Boutiques (Capstone, FOCUS, Benchmark, Woodbridge) | $5M to $100M revenue | $25k to $100k+ upfront work/retainer fees | 50 to 200 buyers compiled manually | Retainer-funded boutique processes |
 | Online Marketplaces & Brokers (Acquire.com, FE International, Quiet Light, Sunbelt) | $100k to $15M value | Listing subscriptions or 8%-15% broker commissions | Opt-in individual buyers, SBA searchers & micro-PE | Public/semi-public fixed-price or self-serve listings |

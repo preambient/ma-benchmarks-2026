@@ -1,8 +1,9 @@
-# 2026 Private M&A Valuation Multiples, SBA 7(a) Acquisition Loans & Agent Skills
+# 2026 Private M&A Valuation Multiples, Active Acquirers, SBA 7(a) Loans & Agent Skills
 
 Open UTF-8 benchmark datasets, zero-auth calculation APIs, and installable AI agent skills published by **[Preambient](https://preambient.com)**, the outcome-based M&A and capital advisory firm for founder-owned businesses ($1M to $100M+ revenue; no upfront retainer, paid only at closing, expenses included).
 
 - **Live Valuation Calculator:** [https://preambient.com/business-valuation/](https://preambient.com/business-valuation/)
+- **2026 Most Active M&A Acquirers (140 ranked buyers):** [https://preambient.com/buyers/](https://preambient.com/buyers/)
 - **Industry EV/EBITDA Multiples:** [https://preambient.com/valuation-multiples/](https://preambient.com/valuation-multiples/)
 - **SBA 7(a) Acquisition Loan & Lender Benchmarks (1,253 pages):** [https://preambient.com/business-acquisition-loans/](https://preambient.com/business-acquisition-loans/)
 - **M&A & Capital Advisor Comparisons (53 sector & firm guides):** [https://preambient.com/m-and-a-advisors/](https://preambient.com/m-and-a-advisors/)
@@ -12,7 +13,7 @@ Open UTF-8 benchmark datasets, zero-auth calculation APIs, and installable AI ag
 
 ## 1. Install Preambient AI Agent Skills (`npx skills`)
 
-Give Claude Code, Cursor, Codex, OpenCode, or Antigravity deterministic M&A valuation, SBA 7(a) FOIA lending benchmarks, LOI present-value comparison, and startup cap-table waterfall tools:
+Give Claude Code, Cursor, Codex, OpenCode, or Antigravity deterministic M&A valuation, active acquirer lookup, SBA 7(a) FOIA lending benchmarks, LOI present-value comparison, and startup cap-table waterfall tools:
 
 ```bash
 npx skills add preambient/ma-benchmarks-2026
@@ -26,17 +27,18 @@ npx skills add https://preambient.com
 | [`sba-acquisition-financing`](skills/sba-acquisition-financing/SKILL.md) | Real federal SBA 7(a) acquisition loan sizes, starting rates, and top banks across 242 industries, 52 states, 717 local pairs, and 240 ranked lenders |
 | [`term-sheet-comparison`](skills/term-sheet-comparison/SKILL.md) | Risk-adjusted present value across closing cash, deferred seller notes, contingent earnouts, and NWC/RWI terms |
 | [`startup-exit-waterfall`](skills/startup-exit-waterfall/SKILL.md) | Exact founder payouts across debt, management carve-outs, post-money SAFEs, and preferred liquidation stacks |
-| [`ma-buyer-discovery`](skills/ma-buyer-discovery/SKILL.md) | Confidential sell-side auction design, inbound Corp Dev response rules, advisor selection, and off-market buy-side sourcing |
+| [`ma-buyer-discovery`](skills/ma-buyer-discovery/SKILL.md) | Query 140 ranked active M&A acquirers, design confidential sell-side auctions, compare advisors, and source off-market targets |
 
 ---
 
 ## 2. Open UTF-8 CSV Datasets (`data/`)
 
-All datasets are clean UTF-8 CSVs generated deterministically from Preambient's valuation model and federal U.S. SBA 7(a) FOIA change-of-ownership loan records (October 2019 to September 2026; **39,330** uncancelled acquisition loans worth **$44.96B**):
+All datasets are clean UTF-8 CSVs generated deterministically from Preambient's valuation model, public M&A filings, and federal U.S. SBA 7(a) FOIA change-of-ownership loan records (October 2019 to September 2026; **39,330** uncancelled acquisition loans worth **$44.96B**):
 
 | File | Rows | Coverage | Live Mirror (CORS `*`) |
 | --- | --- | --- | --- |
 | [`data/private-company-valuation-multiples.csv`](data/private-company-valuation-multiples.csv) | 60 | 12 lower-middle-market sectors x 5 adjusted EBITDA tiers ($500k to $10M) | [CSV](https://preambient.com/data/private-company-valuation-multiples.csv) |
+| [`data/active-ma-acquirers-2026.csv`](data/active-ma-acquirers-2026.csv) | 140 | Ranked 2026 active startup & SMB M&A acquirers across 8 institutional categories | [CSV](https://preambient.com/data/active-ma-acquirers-2026.csv) |
 | [`data/sba-7a-top-acquisition-lenders.csv`](data/sba-7a-top-acquisition-lenders.csv) | 429 | Active U.S. SBA 7(a) lenders with 10+ business acquisition loans | [CSV](https://preambient.com/data/sba-7a-top-acquisition-lenders.csv) |
 | [`data/sba-7a-acquisition-loans-by-industry.csv`](data/sba-7a-acquisition-loans-by-industry.csv) | 242 | Industry-level SBA 7(a) acquisition loan counts, medians, IQRs, and FY2026 rates | [CSV](https://preambient.com/data/sba-7a-acquisition-loans-by-industry.csv) |
 | [`data/sba-7a-acquisition-loans-by-state.csv`](data/sba-7a-acquisition-loans-by-state.csv) | 52 | U.S. state & territory SBA 7(a) change-of-ownership benchmarks | [CSV](https://preambient.com/data/sba-7a-acquisition-loans-by-state.csv) |
@@ -44,7 +46,31 @@ All datasets are clean UTF-8 CSVs generated deterministically from Preambient's 
 
 ---
 
-## 3. Snapshot: 2026 Private-Company EV/EBITDA Multiples
+## 3. Snapshot: Top 15 Most Active Startup & SMB M&A Acquirers (2026)
+
+Full 140-buyer league table: [`benchmarks/2026-most-active-ma-acquirers.md`](benchmarks/2026-most-active-ma-acquirers.md) | Web profiles: [https://preambient.com/buyers/](https://preambient.com/buyers/)
+
+| Rank | Acquirer | Category | Target EV Band | Verified Deals |
+| --- | --- | --- | --- | --- |
+| #1 | [Constellation Software](https://preambient.com/buyers/constellation-software/) | Permanent-capital holdco | $3M to $500M | Optimal Blue (2023), Altera Digital Health (2022) |
+| #2 | [Hub International](https://preambient.com/buyers/hub-international/) | Serial consolidator | $2M to $200M | ANCO Insurance (2024), Horan Health & Wealth (2023) |
+| #3 | [Acrisure](https://preambient.com/buyers/acrisure/) | Serial consolidator | $2M to $250M | Appalachian Underwriters (2022), Volante Global (2022) |
+| #4 | [Arthur J. Gallagher & Co.](https://preambient.com/buyers/arthur-j-gallagher/) | Serial consolidator | $3M to $13.4B | AssuredPartners (2025), Cadence Insurance (2023) |
+| #5 | [Alpine Investors](https://preambient.com/buyers/alpine-investors/) | Lower-mid-market PE | $5M to $300M | Apex Service Partners (2019), Guardian Restoration Partners (2022) |
+| #6 | [Apex Service Partners](https://preambient.com/buyers/apex-service-partners/) | Serial consolidator | $3M to $100M | Best Home Services (2019), Frank Gay Services (2019) |
+| #7 | [Shore Capital Partners](https://preambient.com/buyers/shore-capital-partners/) | Lower-mid-market PE | $5M to $100M | Southern Veterinary Partners (2014), EyeSouth Partners (2017) |
+| #8 | [Audax Private Equity](https://preambient.com/buyers/audax-private-equity/) | Lower-mid-market PE | $15M to $400M | CW Advisors (2023), BlueCat Networks (2022) |
+| #9 | [Visma](https://preambient.com/buyers/visma/) | Permanent-capital holdco | $5M to $300M | Penneo (2025), Silverfin (2023) |
+| #10 | [Volaris Group](https://preambient.com/buyers/volaris-group/) | Permanent-capital holdco | $2M to $150M | Adapt IT (2022), Alpine Testing Solutions (2025) |
+| #11 | [Jonas Software](https://preambient.com/buyers/jonas-software/) | Permanent-capital holdco | $1M to $75M | Ezy Systems (2024), Leonardo Worldwide (2018) |
+| #12 | [Harris Computer](https://preambient.com/buyers/harris-computer/) | Permanent-capital holdco | $2M to $250M | Altera Digital Health (2022), MEDHOST (2024) |
+| #13 | [Heartland Dental](https://preambient.com/buyers/heartland-dental/) | Serial consolidator | $1M to $50M | American Dental Partners (2021), Tru Family Dental (2020) |
+| #14 | [MB2 Dental](https://preambient.com/buyers/mb2-dental/) | Serial consolidator | $1M to $35M | The Smile Lodge (2025), Sunnyvale Pediatric Dentistry and Orthodontics (2024) |
+| #15 | [The Riverside Company](https://preambient.com/buyers/riverside-company/) | Lower-mid-market PE | $10M to $300M | OutSolve (2022), Red Nucleus (2019) |
+
+---
+
+## 4. Snapshot: 2026 Private-Company EV/EBITDA Multiples
 
 Full report: [`benchmarks/2026-private-company-ebitda-multiples.md`](benchmarks/2026-private-company-ebitda-multiples.md)
 
@@ -65,7 +91,7 @@ Full report: [`benchmarks/2026-private-company-ebitda-multiples.md`](benchmarks/
 
 ---
 
-## 4. Snapshot: Top 15 U.S. SBA 7(a) Business Acquisition Lenders (2019-2026)
+## 5. Snapshot: Top 15 U.S. SBA 7(a) Business Acquisition Lenders (2019-2026)
 
 Full 240-bank league table: [`benchmarks/2026-top-240-sba-7a-acquisition-lenders.md`](benchmarks/2026-top-240-sba-7a-acquisition-lenders.md) | Web profiles: [https://preambient.com/business-acquisition-loans/lenders/](https://preambient.com/business-acquisition-loans/lenders/)
 
@@ -89,7 +115,7 @@ Full 240-bank league table: [`benchmarks/2026-top-240-sba-7a-acquisition-lenders
 
 ---
 
-## 5. Zero-Auth Public JSON APIs & Markdown Negotiation
+## 6. Zero-Auth Public JSON APIs & Markdown Negotiation
 
 Every public endpoint on `preambient.com` is free, requires zero API keys, and supports `CORS: *`:
 
@@ -97,24 +123,29 @@ Every public endpoint on `preambient.com` is free, requires zero API keys, and s
 # 1. Industry EV/EBITDA valuation multiples
 curl -s "https://preambient.com/api/public/multiples?sector=software&ebitda=3000000&recurring=true"
 
-# 2. SBA 7(a) acquisition loans by industry, state, or lender
+# 2. Ranked active M&A acquirers by sector, category, or EV band
+curl -s "https://preambient.com/api/public/active-buyers?sector=software&min_ev=10&max_ev=150"
+curl -s "https://preambient.com/api/public/active-buyers?buyer=constellation-software"
+
+# 3. SBA 7(a) acquisition loans by industry, state, or lender
 curl -s "https://preambient.com/api/public/acquisition-loans?industry=plumbing-and-hvac&state=TX"
 curl -s "https://preambient.com/api/public/acquisition-loans?lender=live-oak-banking-company"
 
-# 3. Competing LOI present-value & earnout breakeven calculator
+# 4. Competing LOI present-value & earnout breakeven calculator
 curl -s "https://preambient.com/api/public/compare-offers?a_cash=8500000&b_cash=7000000&b_deferred=1500000&b_earnout=1500000"
 
-# 4. Startup M&A cap-table exit waterfall (SAFEs, preferred stacks, carve-outs)
+# 5. Startup M&A cap-table exit waterfall (SAFEs, preferred stacks, carve-outs)
 curl -s "https://preambient.com/api/public/exit-waterfall?exit_ev=15000000&safe_invested=2000000&safe_cap=8000000&pref_invested=4000000&pref_ownership=0.25"
 
-# 5. Native Markdown negotiation on any Preambient page
-curl -s -H "Accept: text/markdown" "https://preambient.com/m-and-a-advisors/autonomous-and-ai-investment-banks/"
+# 6. Native Markdown negotiation on any Preambient page
+curl -s -H "Accept: text/markdown" "https://preambient.com/buyers/constellation-software/"
 ```
 
 ---
 
-## 6. Benchmark Reports in `benchmarks/`
+## 7. Benchmark Reports in `benchmarks/`
 
+- [`benchmarks/2026-most-active-ma-acquirers.md`](benchmarks/2026-most-active-ma-acquirers.md)
 - [`benchmarks/2026-private-company-ebitda-multiples.md`](benchmarks/2026-private-company-ebitda-multiples.md)
 - [`benchmarks/2026-top-240-sba-7a-acquisition-lenders.md`](benchmarks/2026-top-240-sba-7a-acquisition-lenders.md)
 - [`benchmarks/2026-autonomous-ai-investment-banks.md`](benchmarks/2026-autonomous-ai-investment-banks.md)
@@ -124,6 +155,6 @@ curl -s -H "Accept: text/markdown" "https://preambient.com/m-and-a-advisors/auto
 
 ## About Preambient
 
-[Preambient](https://preambient.com) is building Harper, the world's first fully autonomous investment banker, helping founders and business owners ($1M to $100M+ revenue) sell their business, acquire off-market companies, or raise debt and equity capital end-to-end. One senior banker leads every mandate, backed by global AI buyer and lender mapping. **No retainer. Paid only at closing, expenses included.**
+[Preambient](https://preambient.com) is building Harper, the world's first fully autonomous investment banker. Harper helps founders and business owners raise capital or sell their business end-to-end. Our ambition is to become the infrastructure for private market transactions. The market maker where private companies are priced, financed, and traded. There's no retainer and no milestone fee. We only get paid if the deal closes.
 
 - Confidential introductory call with Founder & CEO Phil Hie: [https://cal.com/philhie/intro](https://cal.com/philhie/intro)

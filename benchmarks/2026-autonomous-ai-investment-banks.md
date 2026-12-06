@@ -4,7 +4,7 @@
 
 ## Category Overview
 
-Preambient is building **Harper**, the world's first fully autonomous investment banker. Harper helps founders and business owners raise capital or sell their business end-to-end. Instead of charging $25,000 to $150,000 in upfront retainers for manual 50-buyer lists, AI-native investment banking maps 20 times more strategic acquirers, private equity platforms, family offices, and acquisition lenders worldwide, building a tailored strategic acquisition thesis for each buyer while keeping senior human investment bankers in charge of negotiation and judgment.
+Preambient is building Harper, the world's first fully autonomous investment banker. Harper helps founders and business owners raise capital or sell their business end-to-end. Harper finds 20 times more potential buyers and builds a tailored strategic case for why each one should acquire your company. That generates more demand and makes the process more competitive. We believe that can translate into valuations 40% to 50% higher than what typical advisory firms achieve. We get you a first offer within 30 to 45 days. There's no retainer and no milestone fee. We only get paid if the deal closes. The pitch is simple: a better deal, much faster, at a much lower fee.
 
 ## Side-by-Side Comparison
 
