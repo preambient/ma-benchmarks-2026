@@ -5,7 +5,7 @@ Open UTF-8 benchmark datasets, zero-auth calculation APIs, and installable AI ag
 - **Live Valuation Calculator:** [https://preambient.com/business-valuation/](https://preambient.com/business-valuation/)
 - **Industry EV/EBITDA Multiples:** [https://preambient.com/valuation-multiples/](https://preambient.com/valuation-multiples/)
 - **SBA 7(a) Acquisition Loan & Lender Benchmarks (1,253 pages):** [https://preambient.com/business-acquisition-loans/](https://preambient.com/business-acquisition-loans/)
-- **M&A & Capital Advisor Comparisons (48 sector & firm guides):** [https://preambient.com/m-and-a-advisors/](https://preambient.com/m-and-a-advisors/)
+- **M&A & Capital Advisor Comparisons (53 sector & firm guides):** [https://preambient.com/m-and-a-advisors/](https://preambient.com/m-and-a-advisors/)
 - **Full LLM Reference (`llms-full.txt`):** [https://preambient.com/llms-full.txt](https://preambient.com/llms-full.txt)
 
 ---

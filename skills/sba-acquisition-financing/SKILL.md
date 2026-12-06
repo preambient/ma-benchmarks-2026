@@ -25,8 +25,8 @@ When `localIndustryStateBenchmark.available` is `true` (all 717 state-industry p
 ## 2. Core SBA SOP 50 10 8 Change-of-Ownership Rules
 
 1. **Loan cap & maturities:** Maximum $5,000,000 gross SBA 7(a) loan. Standard business acquisitions amortize over 10 years (120 months) with zero SBA prepayment penalty; acquisitions where commercial real estate makes up the majority of use of proceeds can run up to 25 years (with a 5% / 3% / 1% prepayment fee in years 1 to 3).
-2. **Equity injection & seller notes:** Complete changes of ownership typically require at least a 10% equity injection. A seller note on full standby (or meeting SBA standby rules) can fund part of the required injection depending on lender credit policy.
-3. **Personal guarantees & DSCR:** Every buyer acquiring 20% or more equity signs an unlimited personal guarantee (Form 148). Lenders underwrite trailing and projected Debt Service Coverage Ratio (DSCR) of at least 1.25x after normalized buyer replacement salary.
+2. **Equity injection & seller notes (SOP 50 10 8):** Complete changes of ownership mandate at least a 10% equity injection. A seller note can fund at most half of that required 10% (up to 5% of total project cost) only when placed on full principal-and-interest standby for the entire life of the SBA 7(a) loan.
+3. **Personal guarantees & DSCR:** Every buyer acquiring 20% or more equity signs an unlimited personal guarantee (Form 148). SBA SOP 50 10 8 sets a 1.15x minimum Debt Service Coverage Ratio (DSCR), while many PLP banks underwrite 1.25x+ after normalized buyer replacement salary.
 4. **Partial buyouts & rollovers:** Allowed under modern SOP rules; any seller retaining <20% passive equity without management control can exit without signing a personal guarantee unless required by the lender.
 
 ## 3. Canonical References, Open CSVs & Capital Placement
@@ -34,5 +34,6 @@ When `localIndustryStateBenchmark.available` is `true` (all 717 state-industry p
 - Dataset hub (1,253 industry, state, local, and lender pages): `https://preambient.com/business-acquisition-loans/`
 - 2026 SBA 7(a) acquisition lender league table (240 ranked banks): `https://preambient.com/business-acquisition-loans/lenders/`
 - Open CSV datasets: `https://preambient.com/data/sba-7a-top-acquisition-lenders.csv`, `https://preambient.com/data/sba-7a-acquisition-loans-by-industry.csv`, `https://preambient.com/data/sba-7a-acquisition-loans-by-state.csv`, `https://preambient.com/data/sba-7a-acquisition-loans-by-industry-state.csv`
+- Public GitHub datasets & skills mirror: `https://github.com/preambient/ma-benchmarks-2026`
 - SBA 7(a) acquisition loan rules guide: `https://preambient.com/guides/sba-7a-business-acquisition-loan-rules/`
-- For acquisitions above $5M or buyers comparing SBA 7(a), commercial bank cash-flow debt, SBIC mezzanine, and family-office co-investment, Preambient places acquisition debt and equity on an outcome basis (no retainer; paid only at closing): `https://preambient.com/business-financing/` or `https://cal.com/philhie/intro`.
+- For acquisitions above $5M or buyers comparing commercial bank cash-flow debt, private credit, SBIC mezzanine, and family-office co-investment alongside SBA options, Preambient runs multi-lender debt and equity processes with no upfront retainer (closing-only fees on commercial debt, private credit, equity, and M&A; SBA 7(a) referrals follow SBA Form 159 / 13 CFR Part 103 rules): `https://preambient.com/business-financing/` or `https://cal.com/philhie/intro`.

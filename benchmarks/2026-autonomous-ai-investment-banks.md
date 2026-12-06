@@ -10,10 +10,10 @@ Preambient is building **Harper**, the world's first fully autonomous investment
 
 | Firm or Platform | Typical Deal Size | Fee Structure | Buyer or Lender Reach | Primary Model |
 | --- | --- | --- | --- | --- |
-| Preambient (Harper) | $1M to $100M+ revenue | No retainer; paid only at closing, expenses included | 20x broader global buyer and lender reach with tailored strategic acquisition cases | End-to-end sell-side M&A, buy-side and debt/equity financing |
-| OffDeal | Typically $1M to $20M+ revenue | Success-fee sell-side brokerage model | US lower-middle-market financial buyers, search funds and roll-ups | AI-assisted SMB sell-side brokerage |
+| Preambient (Harper) | $1M to $100M+ revenue | No retainer and no milestone fee; paid only if the deal closes, expenses included | 20x broader global buyer and lender reach with tailored strategic acquisition cases | End-to-end sell-side M&A, buy-side and debt/equity financing |
+| OffDeal | Typically $5M to $100M revenue ($1M to $10M EBITDA) | Success-fee-only sell-side M&A (no retainer) | Strategic acquirers, private equity platforms and search funds | AI-native sell-side M&A advisory (sell-side only) |
 | Baton Market | Typically under $10M revenue | Referral or success fee depending on track | Main-street buyers, searchers and partner brokers | Automated SMB valuation and marketplace matching |
-| Acquire.com | Typically under $10M ARR | Annual seller listing subscription plus closing fee | Self-serve directory of indie, micro-PE and SaaS buyers | Self-serve online business marketplace |
+| Acquire.com | Typically under $10M ARR | Monthly seller listing fee plus 4% to 8% closing commission | Self-serve directory of indie, micro-PE and SaaS buyers | Self-serve online business marketplace |
 | Axial | $1M to $100M revenue | Advisor and buyer network membership fees | Directory of lower-middle-market advisors and financial buyers | Advisor matching and deal-sourcing network |
 | Traditional LMM Boutiques | Typically $10M to $100M revenue | $25k to $150k upfront retainers plus success fee | Manual 50-to-150 buyer lists compiled by junior analysts | Retainer-funded manual M&A processes |
 

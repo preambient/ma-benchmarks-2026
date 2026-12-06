@@ -16,7 +16,7 @@ curl -s "https://preambient.com/api/public/exit-waterfall?exit_ev=15000000&debt=
 ### Query Parameters
 - `exit_ev`: Gross acquisition enterprise value in USD
 - `debt`: Senior debt and payoff fees deducted ahead of equity
-- `carveout_pct` & `founder_carveout_share`: Management carve-out bonus pool (0 to 0.5) and founder share of that pool
+- `carveout_pct` & `founder_carveout_share`: Management carve-out bonus pool (0 to 0.3) and founder share of that pool
 - `safe_invested` & `safe_cap`: Post-money SAFE principal and valuation cap (automatically selects the higher of 1x cash-out or converted pro-rata share)
 - `pref_invested`, `pref_multiple`, `pref_ownership`, `participating`: Preferred stock liquidation stack (`participating=true` models double-dip participation; `false` models 1x non-participating conversion threshold)
 - `founder_common_share`: Founder share of the common and option pool (0 to 1)

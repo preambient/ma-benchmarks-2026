@@ -255,4 +255,4 @@ Compiled by [Preambient](https://preambient.com) from federal U.S. Small Busines
 | #239 | [Lake Ridge Bank](https://preambient.com/business-acquisition-loans/lenders/lake-ridge-bank/) | 25 | $15.60M | $350,000 | 7.25% * |
 | #240 | [Community Bank](https://preambient.com/business-acquisition-loans/lenders/community-bank/) | 25 | $7.02M | $135,000 | 9.11% * |
 
-\* Fewer than 10 rated loans in fiscal 2026; treat single-year rate as a rough guide. Full 467-lender table (10+ loans) available in [`data/sba-7a-top-acquisition-lenders.csv`](../data/sba-7a-top-acquisition-lenders.csv).
+\* Fewer than 10 rated loans in fiscal 2026; treat single-year rate as a rough guide. Full 429-lender table (10+ loans) available in [`data/sba-7a-top-acquisition-lenders.csv`](../data/sba-7a-top-acquisition-lenders.csv).

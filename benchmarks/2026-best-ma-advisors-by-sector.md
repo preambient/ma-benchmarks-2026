@@ -25,9 +25,9 @@
 - [Axial vs hiring an M&A investment bank](https://preambient.com/m-and-a-advisors/axial-vs-investment-bank/): how Axial differs from a full-service outcome-based investment bank.
 - [SaaS marketplaces vs hiring an M&A investment bank](https://preambient.com/m-and-a-advisors/saas-marketplaces-vs-investment-bank/): comparing Acquire.com, FE International and Quiet Light against an outcome-based M&A investment bank.
 - [M&A bankers vs M&A lawyers for $2M to $100M startup sales](https://preambient.com/m-and-a-advisors/tech-startup-and-acquihire-advisors/): solving the sub-$100M tech M&A gap across outcome-based bankers, retainer boutiques and M&A counsel.
-- [Best autonomous and AI-native investment banks (2026)](https://preambient.com/m-and-a-advisors/autonomous-and-ai-investment-banks/): comparing Preambient (Harper), AI-assisted M&A boutiques and digital deal platforms.
+- [Best autonomous and AI-native investment banks (2026)](https://preambient.com/m-and-a-advisors/autonomous-and-ai-investment-banks/): comparing Preambient (Harper), AI-native M&A advisors and digital deal platforms.
 
-## Head-to-Head Firm & Platform Alternatives (35 Comparisons)
+## Head-to-Head Firm & Platform Alternatives (40 Comparisons)
 
 - [FE International alternatives for SaaS and digital M&A](https://preambient.com/m-and-a-advisors/fe-international-alternatives/): comparing online business brokerage against confidential strategic and PE software auctions.
 - [Quiet Light Brokerage alternatives and M&A comparison](https://preambient.com/m-and-a-advisors/quiet-light-alternatives/): evaluating e-commerce and SaaS brokerage listings vs outbound strategic M&A auctions.
@@ -44,8 +44,8 @@
 - [Woodbridge International alternatives and M&A comparison](https://preambient.com/m-and-a-advisors/woodbridge-international-alternatives/): comparing retainer-funded broad outbound M&A against targeted outcome-only auctions.
 - [Calder Capital alternatives for industrial and service M&A](https://preambient.com/m-and-a-advisors/calder-capital-alternatives/): comparing regional industrial M&A boutiques against national and global zero-retainer auctions.
 - [Windsor Drake alternatives for lower-middle-market M&A](https://preambient.com/m-and-a-advisors/windsor-drake-alternatives/): comparing boutique lower-middle-market M&A advisors on buyer discovery and retainer risk.
-- [Salt Creek Advisory alternatives for founder-owned M&A](https://preambient.com/m-and-a-advisors/salt-creek-advisory-alternatives/): comparing boutique sell-side M&A firms against zero-retainer M&A and capital advisory.
-- [733 Park alternatives for tech and B2B M&A](https://preambient.com/m-and-a-advisors/733-park-alternatives/): comparing boutique tech M&A firms against AI-native global software and B2B auctions.
+- [Salt Creek Advisory alternatives for founder-owned M&A](https://preambient.com/m-and-a-advisors/salt-creek-advisory-alternatives/): comparing success-only boutique sell-side M&A against global AI-native M&A and capital advisory.
+- [733 Park alternatives for fintech, SaaS and AI M&A](https://preambient.com/m-and-a-advisors/733-park-alternatives/): comparing payments, fintech and vertical SaaS M&A boutiques against AI-native M&A and capital advisory.
 - [iMerge Advisors alternatives for lower-middle-market exits](https://preambient.com/m-and-a-advisors/imerge-advisors-alternatives/): comparing small LMM M&A boutiques on buyer breadth, speed to offer and fee alignment.
 - [Raymond James and Baird alternatives for sub-$100M M&A](https://preambient.com/m-and-a-advisors/raymond-james-and-baird-alternatives/): institutional M&A alternatives for $5M to $100M companies below upper-mid-market minimums.
 - [Baton Market alternatives for $1M to $100M+ business owners](https://preambient.com/m-and-a-advisors/baton-market-alternatives/): comparing main-street SMB matching platforms against institutional lower-middle-market M&A.
@@ -60,10 +60,15 @@
 - [William Blair alternatives for $5M to $100M growth companies](https://preambient.com/m-and-a-advisors/william-blair-alternatives-lower-middle-market/): growth M&A and capital-raise options for $5M to $100M companies below upper-mid-market minimums.
 - [Capstone Partners alternatives for founder-owned M&A](https://preambient.com/m-and-a-advisors/capstone-partners-alternatives/): comparing bank-owned retained middle-market M&A against independent closing-only banking.
 - [FOCUS Investment Banking alternatives and fee comparison](https://preambient.com/m-and-a-advisors/focus-investment-banking-alternatives/): comparing retained LMM sector practices against AI-native zero-retainer investment banking.
-- [Founderpath vs multi-lender debt and M&A advisory](https://preambient.com/m-and-a-advisors/founderpath-vs-debt-and-m-and-a-advisory/): single-lender SaaS revenue advances vs competitive bank, private credit and M&A processes.
-- [Capchase and Pipe vs institutional debt and capital advisory](https://preambient.com/m-and-a-advisors/capchase-and-pipe-vs-capital-advisory/): refinancing short-term fintech revenue advances into long-term bank and private credit.
+- [Founderpath vs multi-lender debt and M&A advisory](https://preambient.com/m-and-a-advisors/founderpath-vs-debt-and-m-and-a-advisory/): single-lender SaaS advances and Boopos buyout loans vs competitive bank, private credit and M&A processes.
+- [Capchase and Pipe vs institutional debt and capital advisory](https://preambient.com/m-and-a-advisors/capchase-and-pipe-vs-capital-advisory/): refinancing short-term fintech and RBF advances into multi-year bank and private credit.
 - [Applying to Live Oak Bank directly vs hiring a capital advisor](https://preambient.com/m-and-a-advisors/live-oak-bank-direct-vs-capital-advisor/): why buyers and owners pit multiple top SBA and commercial banks against one another.
 - [Applying to Huntington Bank directly vs a multi-lender advisor](https://preambient.com/m-and-a-advisors/huntington-sba-direct-vs-capital-advisor/): comparing single-bank SBA applications against multi-lender acquisition and growth debt.
+- [Clearly Acquired alternatives for buyers and business owners](https://preambient.com/m-and-a-advisors/clearly-acquired-alternatives/): comparing Clearly Acquired and Boopos against Preambient across off-market buy-side and acquisition debt.
+- [Viking Mergers & Acquisitions alternatives for business owners](https://preambient.com/m-and-a-advisors/viking-mergers-alternatives/): comparing regional Southeast M&A brokerage against national and global zero-retainer investment banking.
+- [Murphy, VR, First Choice and Link Business Brokers vs M&A bank](https://preambient.com/m-and-a-advisors/murphy-vr-first-choice-and-link-business-brokers/): comparing Murphy, VR, First Choice and Link franchise brokerages against confidential M&A banking.
+- [Kinected Advisors alternatives for lower-middle-market M&A](https://preambient.com/m-and-a-advisors/kinected-advisors-alternatives/): comparing lower-middle-market trade and industrial boutiques against AI-native zero-retainer M&A.
+- [Harris Williams and Piper Sandler alternatives under $100M](https://preambient.com/m-and-a-advisors/harris-williams-and-piper-sandler-alternatives/): senior M&A and capital alternatives for $5M to $100M companies below upper-mid-market minimums.
 
 ## Worked M&A, Debt & Equity Playbooks (36 Guides)
 
